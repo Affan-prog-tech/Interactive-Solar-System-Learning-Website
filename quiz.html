@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar System Explorer | Quiz</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><i class="fas fa-star"></i> Solar System Explorer</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="planets.html">Planets</a></li>
+                    <li><a href="quiz.html" class="active">Quiz</a></li>
+                    <li><a href="admin.html">Admin</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-header">
+            <h2>Solar System Knowledge Quiz</h2>
+            <p>Test your knowledge about our solar system with these multiple-choice questions</p>
+        </section>
+
+        <div class="quiz-instructions">
+            <h3><i class="fas fa-info-circle"></i> How This Quiz Works</h3>
+            <p>This is a self-assessment quiz. Select your answer for each question, then scroll down to check your answers against the correct ones at the bottom of the page.</p>
+        </div>
+
+        <form class="quiz-form">
+            <div class="question-card">
+                <div class="question-header">
+                    <h3>Question 1: The Sun</h3>
+                    <span class="question-points">10 points</span>
+                </div>
+                <p>What is the Sun primarily composed of?</p>
+                <div class="options">
+                    <label class="option">
+                        <input type="radio" name="q1" value="a">
+                        <span class="option-text">A) Hydrogen and Helium</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q1" value="b">
+                        <span class="option-text">B) Oxygen and Nitrogen</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q1" value="c">
+                        <span class="option-text">C) Carbon Dioxide and Methane</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q1" value="d">
+                        <span class="option-text">D) Iron and Nickel</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="question-card">
+                <div class="question-header">
+                    <h3>Question 2: Planets</h3>
+                    <span class="question-points">10 points</span>
+                </div>
+                <p>Which planet is known as the "Red Planet"?</p>
+                <div class="options">
+                    <label class="option">
+                        <input type="radio" name="q2" value="a">
+                        <span class="option-text">A) Venus</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q2" value="b">
+                        <span class="option-text">B) Jupiter</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q2" value="c">
+                        <span class="option-text">C) Mars</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q2" value="d">
+                        <span class="option-text">D) Saturn</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="question-card">
+                <div class="question-header">
+                    <h3>Question 3: Moons</h3>
+                    <span class="question-points">10 points</span>
+                </div>
+                <p>Which planet has the most moons?</p>
+                <div class="options">
+                    <label class="option">
+                        <input type="radio" name="q3" value="a">
+                        <span class="option-text">A) Jupiter</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q3" value="b">
+                        <span class="option-text">B) Saturn</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q3" value="c">
+                        <span class="option-text">C) Uranus</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q3" value="d">
+                        <span class="option-text">D) Neptune</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="question-card">
+                <div class="question-header">
+                    <h3>Question 4: Dwarf Planets</h3>
+                    <span class="question-points">10 points</span>
+                </div>
+                <p>Which of these is NOT a dwarf planet?</p>
+                <div class="options">
+                    <label class="option">
+                        <input type="radio" name="q4" value="a">
+                        <span class="option-text">A) Pluto</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q4" value="b">
+                        <span class="option-text">B) Ceres</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q4" value="c">
+                        <span class="option-text">C) Eris</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q4" value="d">
+                        <span class="option-text">D) Titan</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="question-card">
+                <div class="question-header">
+                    <h3>Question 5: Planetary Features</h3>
+                    <span class="question-points">10 points</span>
+                </div>
+                <p>Which planet has prominent rings that are easily visible from Earth?</p>
+                <div class="options">
+                    <label class="option">
+                        <input type="radio" name="q5" value="a">
+                        <span class="option-text">A) Jupiter</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q5" value="b">
+                        <span class="option-text">B) Saturn</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q5" value="c">
+                        <span class="option-text">C) Uranus</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q5" value="d">
+                        <span class="option-text">D) Neptune</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="question-card">
+                <div class="question-header">
+                    <h3>Question 6: Temperature Extremes</h3>
+                    <span class="question-points">10 points</span>
+                </div>
+                <p>Which planet is the hottest in our solar system?</p>
+                <div class="options">
+                    <label class="option">
+                        <input type="radio" name="q6" value="a">
+                        <span class="option-text">A) Mercury</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q6" value="b">
+                        <span class="option-text">B) Venus</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q6" value="c">
+                        <span class="option-text">C) Mars</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q6" value="d">
+                        <span class="option-text">D) Jupiter</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="question-card">
+                <div class="question-header">
+                    <h3>Question 7: Size Comparison</h3>
+                    <span class="question-points">10 points</span>
+                </div>
+                <p>Which is the largest planet in our solar system?</p>
+                <div class="options">
+                    <label class="option">
+                        <input type="radio" name="q7" value="a">
+                        <span class="option-text">A) Earth</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q7" value="b">
+                        <span class="option-text">B) Jupiter</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q7" value="c">
+                        <span class="option-text">C) Saturn</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q7" value="d">
+                        <span class="option-text">D) Neptune</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="question-card">
+                <div class="question-header">
+                    <h3>Question 8: Orbit Time</h3>
+                    <span class="question-points">10 points</span>
+                </div>
+                <p>Which planet takes the longest to orbit the Sun?</p>
+                <div class="options">
+                    <label class="option">
+                        <input type="radio" name="q8" value="a">
+                        <span class="option-text">A) Jupiter</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q8" value="b">
+                        <span class="option-text">B) Saturn</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q8" value="c">
+                        <span class="option-text">C) Uranus</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="q8" value="d">
+                        <span class="option-text">D) Neptune</span>
+                    </label>
+                </div>
+            </div>
+        </form>
+
+        <section class="quiz-answers">
+            <h2><i class="fas fa-check-circle"></i> Answer Key</h2>
+            <p>Check your answers here. Remember, this is for learning - don't worry about your score!</p>
+            
+            <div class="answers-grid">
+                <div class="answer-card correct">
+                    <h3>Question 1</h3>
+                    <p><strong>Correct Answer:</strong> A) Hydrogen and Helium</p>
+                    <p>The Sun is composed of about 74% hydrogen and 24% helium.</p>
+                </div>
+                
+                <div class="answer-card correct">
+                    <h3>Question 2</h3>
+                    <p><strong>Correct Answer:</strong> C) Mars</p>
+                    <p>Mars is called the Red Planet due to iron oxide (rust) on its surface.</p>
+                </div>
+                
+                <div class="answer-card correct">
+                    <h3>Question 3</h3>
+                    <p><strong>Correct Answer:</strong> B) Saturn</p>
+                    <p>Saturn has 82 confirmed moons, the most of any planet in our solar system.</p>
+                </div>
+                
+                <div class="answer-card correct">
+                    <h3>Question 4</h3>
+                    <p><strong>Correct Answer:</strong> D) Titan</p>
+                    <p>Titan is a moon of Saturn, not a dwarf planet.</p>
+                </div>
+                
+                <div class="answer-card correct">
+                    <h3>Question 5</h3>
+                    <p><strong>Correct Answer:</strong> B) Saturn</p>
+                    <p>Saturn's rings are the most extensive and visible from Earth with a small telescope.</p>
+                </div>
+                
+                <div class="answer-card correct">
+                    <h3>Question 6</h3>
+                    <p><strong>Correct Answer:</strong> B) Venus</p>
+                    <p>Venus is hotter than Mercury due to its thick atmosphere of carbon dioxide (greenhouse effect).</p>
+                </div>
+                
+                <div class="answer-card correct">
+                    <h3>Question 7</h3>
+                    <p><strong>Correct Answer:</strong> B) Jupiter</p>
+                    <p>Jupiter is more than twice as massive as all the other planets combined.</p>
+                </div>
+                
+                <div class="answer-card correct">
+                    <h3>Question 8</h3>
+                    <p><strong>Correct Answer:</strong> D) Neptune</p>
+                    <p>Neptune takes about 165 Earth years to complete one orbit around the Sun.</p>
+                </div>
+            </div>
+            
+            <div class="score-card">
+                <h3>How to Calculate Your Score</h3>
+                <p>Each correct answer is worth 10 points. Add up your correct answers and multiply by 10.</p>
+                <div class="score-example">
+                    <p><strong>Example:</strong> If you got 6 answers correct, your score would be 6 × 10 = <strong>60 points</strong></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+        </div>
+    </footer>
+</body>
+</html>

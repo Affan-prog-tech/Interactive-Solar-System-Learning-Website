@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar System Explorer | Planets</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .planet-visual {
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        .sun-large {
+            background-image: url('sun.jpg');
+        }
+        .mercury {
+            background-image: url('Mercury.jpg');
+        }
+        .venus {
+            background-image: url('Venus.jpg');
+        }
+        .earth {
+            background-image: url('Earth.jpg');
+        }
+        .mars {
+            background-image: url('Mars.jpg');
+        }
+        .jupiter {
+            background-image: url('Jupiter.jpg');
+        }
+        .saturn {
+            background-image: url('Saturn.jpg');
+        }
+        .uranus {
+            background-image: url('Uranus.jpg');
+        }
+        .neptune {
+            background-image: url('Neptune.jpg');
+        }
+        .pluto {
+            background-image: url('Pluto.jpg');
+        }
+        .ceres {
+            background-image: url('Ceres.jpg');
+        }
+        .eris {
+            background-image: url('Eris.jpg');
+        }
+        .moon {
+            background-image: url('moon.jpg');
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><i class="fas fa-star"></i> Solar System Explorer</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="planets.html" class="active">Planets</a></li>
+                    <li><a href="quiz.html">Quiz</a></li>
+                    <li><a href="admin.html">Admin</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-header">
+            <h2>The Planets of Our Solar System</h2>
+            <p>Explore detailed information about each planet in our solar system</p>
+        </section>
+
+        <section class="planet-category" id="sun">
+            <h2 class="category-title">The Sun</h2>
+            <div class="planet-detail">
+                <div class="planet-visual sun-large"></div>
+                <div class="planet-info">
+                    <h3>Our Star</h3>
+                    <p>The Sun is the star at the center of our solar system. It is a nearly perfect sphere of hot plasma, heated to incandescence by nuclear fusion reactions in its core.</p>
+                    <div class="planet-facts">
+                        <div class="fact">
+                            <strong>Type:</strong> G-type Main Sequence Star
+                        </div>
+                        <div class="fact">
+                            <strong>Age:</strong> 4.6 billion years
+                        </div>
+                        <div class="fact">
+                            <strong>Diameter:</strong> 1,392,684 km
+                        </div>
+                        <div class="fact">
+                            <strong>Temperature:</strong> 5,500°C (surface)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="planet-category" id="inner-planets">
+            <h2 class="category-title">Inner Planets (Terrestrial Planets)</h2>
+            <p class="category-description">The inner solar system contains the four rocky planets that orbit closest to the Sun.</p>
+            
+            <div class="planets-grid">
+                <div class="planet-card">
+                    <div class="planet-visual mercury"></div>
+                    <h3>Mercury</h3>
+                    <p>The smallest and innermost planet in the Solar System.</p>
+                    <div class="planet-stats">
+                        <div><strong>Diameter:</strong> 4,879 km</div>
+                        <div><strong>Orbit Period:</strong> 88 days</div>
+                        <div><strong>Moons:</strong> 0</div>
+                    </div>
+                    <a href="#mercury-detail" class="btn-small">Learn More</a>
+                </div>
+                
+                <div class="planet-card">
+                    <div class="planet-visual venus"></div>
+                    <h3>Venus</h3>
+                    <p>Similar in size to Earth, with a thick, toxic atmosphere.</p>
+                    <div class="planet-stats">
+                        <div><strong>Diameter:</strong> 12,104 km</div>
+                        <div><strong>Orbit Period:</strong> 225 days</div>
+                        <div><strong>Moons:</strong> 0</div>
+                    </div>
+                    <a href="#venus-detail" class="btn-small">Learn More</a>
+                </div>
+                
+                <div class="planet-card">
+                    <div class="planet-visual earth"></div>
+                    <h3>Earth</h3>
+                    <p>Our home planet, the only known place in the universe with life.</p>
+                    <div class="planet-stats">
+                        <div><strong>Diameter:</strong> 12,756 km</div>
+                        <div><strong>Orbit Period:</strong> 365.25 days</div>
+                        <div><strong>Moons:</strong> 1</div>
+                    </div>
+                    <a href="#earth-detail" class="btn-small">Learn More</a>
+                </div>
+                
+                <div class="planet-card">
+                    <div class="planet-visual mars"></div>
+                    <h3>Mars</h3>
+                    <p>The Red Planet, with a thin atmosphere and surface features reminiscent of Earth.</p>
+                    <div class="planet-stats">
+                        <div><strong>Diameter:</strong> 6,792 km</div>
+                        <div><strong>Orbit Period:</strong> 687 days</div>
+                        <div><strong>Moons:</strong> 2</div>
+                    </div>
+                    <a href="#mars-detail" class="btn-small">Learn More</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="planet-category" id="outer-planets">
+            <h2 class="category-title">Outer Planets (Gas & Ice Giants)</h2>
+            <p class="category-description">The outer solar system contains the four giant planets, which are substantially larger than the terrestrial planets.</p>
+            
+            <div class="planets-grid">
+                <div class="planet-card">
+                    <div class="planet-visual jupiter"></div>
+                    <h3>Jupiter</h3>
+                    <p>The largest planet in our solar system, a gas giant with a prominent Great Red Spot.</p>
+                    <div class="planet-stats">
+                        <div><strong>Diameter:</strong> 142,984 km</div>
+                        <div><strong>Orbit Period:</strong> 12 years</div>
+                        <div><strong>Moons:</strong> 79+</div>
+                    </div>
+                    <a href="#jupiter-detail" class="btn-small">Learn More</a>
+                </div>
+                
+                <div class="planet-card">
+                    <div class="planet-visual saturn"></div>
+                    <h3>Saturn</h3>
+                    <p>Famous for its spectacular ring system made of ice particles and rock.</p>
+                    <div class="planet-stats">
+                        <div><strong>Diameter:</strong> 120,536 km</div>
+                        <div><strong>Orbit Period:</strong> 29 years</div>
+                        <div><strong>Moons:</strong> 82+</div>
+                    </div>
+                    <a href="#saturn-detail" class="btn-small">Learn More</a>
+                </div>
+                
+                <div class="planet-card">
+                    <div class="planet-visual uranus"></div>
+                    <h3>Uranus</h3>
+                    <p>An ice giant that rotates on its side, with a unique blue-green color.</p>
+                    <div class="planet-stats">
+                        <div><strong>Diameter:</strong> 51,118 km</div>
+                        <div><strong>Orbit Period:</strong> 84 years</div>
+                        <div><strong>Moons:</strong> 27</div>
+                    </div>
+                    <a href="#uranus-detail" class="btn-small">Learn More</a>
+                </div>
+                
+                <div class="planet-card">
+                    <div class="planet-visual neptune"></div>
+                    <h3>Neptune</h3>
+                    <p>The windiest planet, with the strongest winds in the solar system.</p>
+                    <div class="planet-stats">
+                        <div><strong>Diameter:</strong> 49,528 km</div>
+                        <div><strong>Orbit Period:</strong> 165 years</div>
+                        <div><strong>Moons:</strong> 14</div>
+                    </div>
+                    <a href="#neptune-detail" class="btn-small">Learn More</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="planet-category" id="dwarf-planets">
+            <h2 class="category-title">Dwarf Planets & Other Objects</h2>
+            <p class="category-description">Smaller planetary bodies that orbit the Sun but haven't cleared their orbital path.</p>
+            
+            <div class="planets-grid">
+                <div class="planet-card">
+                    <div class="planet-visual pluto"></div>
+                    <h3>Pluto</h3>
+                    <p>Once considered the ninth planet, now classified as a dwarf planet.</p>
+                    <div class="planet-stats">
+                        <div><strong>Diameter:</strong> 2,377 km</div>
+                        <div><strong>Orbit Period:</strong> 248 years</div>
+                        <div><strong>Moons:</strong> 5</div>
+                    </div>
+                </div>
+                
+                <div class="planet-card">
+                    <div class="planet-visual ceres"></div>
+                    <h3>Ceres</h3>
+                    <p>The largest object in the asteroid belt between Mars and Jupiter.</p>
+                    <div class="planet-stats">
+                        <div><strong>Diameter:</strong> 946 km</div>
+                        <div><strong>Orbit Period:</strong> 4.6 years</div>
+                        <div><strong>Moons:</strong> 0</div>
+                    </div>
+                </div>
+                
+                <div class="planet-card">
+                    <div class="planet-visual eris"></div>
+                    <h3>Eris</h3>
+                    <p>A dwarf planet in the scattered disc, slightly smaller than Pluto.</p>
+                    <div class="planet-stats">
+                        <div><strong>Diameter:</strong> 2,326 km</div>
+                        <div><strong>Orbit Period:</strong> 558 years</div>
+                        <div><strong>Moons:</strong> 1</div>
+                    </div>
+                </div>
+                
+                <div class="planet-card">
+                    <div class="planet-visual moon"></div>
+                    <h3>Earth's Moon</h3>
+                    <p>Earth's only natural satellite, the fifth largest moon in the solar system.</p>
+                    <div class="planet-stats">
+                        <div><strong>Diameter:</strong> 3,475 km</div>
+                        <div><strong>Orbit Period:</strong> 27.3 days</div>
+                        <div><strong>Planet:</strong> Earth</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+        </div>
+    </footer>
+</body>
+</html>

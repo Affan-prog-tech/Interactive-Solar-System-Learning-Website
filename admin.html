@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar System Explorer | Admin</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><i class="fas fa-star"></i> Solar System Explorer</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="planets.html">Planets</a></li>
+                    <li><a href="quiz.html">Quiz</a></li>
+                    <li><a href="admin.html" class="active">Admin</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-header">
+            <h2>Website Administration</h2>
+            <p>Manage content and track learning progress (simulated admin panel)</p>
+        </section>
+
+        <div class="admin-warning">
+            <h3><i class="fas fa-lock"></i> Admin Access Required</h3>
+            <p>This is a simulated admin panel for demonstration purposes only. In a real application, this would require secure authentication.</p>
+        </div>
+
+        <div class="admin-grid">
+            <section class="admin-card">
+                <h3><i class="fas fa-chart-line"></i> Learning Analytics</h3>
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <h4>Total Visitors</h4>
+                        <p class="stat-number">1,247</p>
+                        <p class="stat-change">+12% this month</p>
+                    </div>
+                    <div class="stat-box">
+                        <h4>Quiz Attempts</h4>
+                        <p class="stat-number">893</p>
+                        <p class="stat-change">+8% this month</p>
+                    </div>
+                    <div class="stat-box">
+                        <h4>Avg. Quiz Score</h4>
+                        <p class="stat-number">72%</p>
+                        <p class="stat-change">+5% this month</p>
+                    </div>
+                    <div class="stat-box">
+                        <h4>Completed Modules</h4>
+                        <p class="stat-number">645</p>
+                        <p class="stat-change">+15% this month</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="admin-card">
+                <h3><i class="fas fa-book"></i> Content Management</h3>
+                <p>Manage learning materials and website content:</p>
+                
+                <div class="content-list">
+                    <div class="content-item">
+                        <h4>Planet Information Pages</h4>
+                        <div class="content-status">
+                            <span class="status published">Published</span>
+                            <a href="planets.html" class="btn-small">View</a>
+                        </div>
+                    </div>
+                    
+                    <div class="content-item">
+                        <h4>Solar System Quiz</h4>
+                        <div class="content-status">
+                            <span class="status published">Published</span>
+                            <a href="quiz.html" class="btn-small">View</a>
+                        </div>
+                    </div>
+                    
+                    <div class="content-item">
+                        <h4>Homepage Content</h4>
+                        <div class="content-status">
+                            <span class="status published">Published</span>
+                            <a href="index.html" class="btn-small">View</a>
+                        </div>
+                    </div>
+                    
+                    <div class="content-item">
+                        <h4>Asteroids & Comets Section</h4>
+                        <div class="content-status">
+                            <span class="status draft">Draft</span>
+                            <button class="btn-small">Edit</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="add-content">
+                    <h4>Add New Content</h4>
+                    <form class="simple-form">
+                        <input type="text" placeholder="Content Title" class="form-input">
+                        <select class="form-input">
+                            <option value="">Select Content Type</option>
+                            <option value="planet">Planet Page</option>
+                            <option value="article">Learning Article</option>
+                            <option value="quiz">Quiz</option>
+                            <option value="video">Video Lesson</option>
+                        </select>
+                        <button type="submit" class="btn">Create New</button>
+                    </form>
+                </div>
+            </section>
+
+            <section class="admin-card">
+                <h3><i class="fas fa-cogs"></i> Website Settings</h3>
+                <form class="settings-form">
+                    <div class="form-group">
+                        <label for="site-title">Site Title</label>
+                        <input type="text" id="site-title" value="Solar System Explorer" class="form-input">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="site-description">Site Description</label>
+                        <textarea id="site-description" class="form-input" rows="3">An educational website about our solar system for learners of all ages.</textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="main-color">Primary Color</label>
+                        <div class="color-picker">
+                            <input type="color" id="main-color" value="#2c3e50" class="color-input">
+                            <span>#2c3e50 (Dark Blue)</span>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="site-status">Site Status</label>
+                        <select id="site-status" class="form-input">
+                            <option value="live" selected>Live (Visible to everyone)</option>
+                            <option value="maintenance">Maintenance Mode</option>
+                            <option value="dev">Development Mode</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="submit" class="btn">Save Settings</button>
+                        <button type="reset" class="btn btn-secondary">Reset to Defaults</button>
+                    </div>
+                </form>
+            </section>
+
+            <section class="admin-card">
+                <h3><i class="fas fa-users"></i> User Feedback</h3>
+                <p>Recent comments and suggestions from users:</p>
+                
+                <div class="feedback-list">
+                    <div class="feedback-item">
+                        <div class="feedback-header">
+                            <strong>Alex Johnson</strong>
+                            <span class="feedback-date">Oct 12, 2023</span>
+                        </div>
+                        <p>"The planet comparison charts are really helpful! Could you add more information about exoplanets?"</p>
+                        <div class="feedback-actions">
+                            <span class="status read">Read</span>
+                            <button class="btn-small">Reply</button>
+                        </div>
+                    </div>
+                    
+                    <div class="feedback-item">
+                        <div class="feedback-header">
+                            <strong>Maria Garcia</strong>
+                            <span class="feedback-date">Oct 10, 2023</span>
+                        </div>
+                        <p>"The quiz was fun but challenging. Maybe add an easier level for younger students?"</p>
+                        <div class="feedback-actions">
+                            <span class="status unread">Unread</span>
+                            <button class="btn-small">Reply</button>
+                        </div>
+                    </div>
+                    
+                    <div class="feedback-item">
+                        <div class="feedback-header">
+                            <strong>Teacher123</strong>
+                            <span class="feedback-date">Oct 8, 2023</span>
+                        </div>
+                        <p>"Using this in my 6th grade science class. Students love the interactive diagrams. Thank you!"</p>
+                        <div class="feedback-actions">
+                            <span class="status read">Read</span>
+                            <button class="btn-small">Reply</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="feedback-summary">
+                    <h4>Feedback Summary</h4>
+                    <p><strong>24</strong> comments received this month | <strong>18</strong> responded to</p>
+                    <p>Average rating: <strong>4.7</strong> out of 5 stars</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <!-- Footer content removed as requested -->
+        </div>
+    </footer>
+</body>
+</html>
